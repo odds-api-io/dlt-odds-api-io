@@ -1,0 +1,22 @@
+[project]
+name = "dlt-odds-api-io"
+version = "0.1.0"
+description = "dlt source for the Odds-API.io sports odds data API: sports, leagues, bookmakers, events, odds and historical closing odds"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.9"
+dependencies = ["dlt>=1.10.0"]
+
+[dependency-groups]
+dev = ["dlt[duckdb]>=1.10.0", "pytest>=8", "requests-mock>=1.12", "ruff>=0.6"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "sources"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]

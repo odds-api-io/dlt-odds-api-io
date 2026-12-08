@@ -1,0 +1,8 @@
+[runtime]
+log_level = "WARNING"
+
+[sources.odds_api_io]
+sports = ["football"]
+# leagues = ["england-premier-league"]
+# bookmakers = ["Bet365", "SingBet"]
+# markets = ["ML", "Totals", "Spread"]
