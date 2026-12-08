@@ -30,7 +30,7 @@ extend a dlt pipeline for Odds-API.io.
 Other endpoints you can add as resources: `/events/live`, `/events/{id}`, `/participants`, `/markets?sport=`,
 `/odds/movements`, `/odds/updated` (delta since a unix timestamp at most 90 seconds old),
 `/historical/closing-lines` (closing odds for whole leagues in one call, `limit` max 100 with `skip`),
-`/outrights`, `/outrights/odds`, `/settlements`.
+`/outrights`, `/outrights/odds`.
 
 ## Market names
 
