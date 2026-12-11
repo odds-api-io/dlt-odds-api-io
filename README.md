@@ -32,8 +32,7 @@ dlt pipeline odds_api_io_odds show
 ```
 
 See [sources/odds_api_io/README.md](sources/odds_api_io/README.md) for resources, configuration, incremental
-loading and rate limits. [AGENTS.md](AGENTS.md) gives coding agents (Claude Code, Cursor, Codex, Copilot)
-the API context they need to extend the pipeline.
+loading and rate limits.
 
 ## Example queries
 
